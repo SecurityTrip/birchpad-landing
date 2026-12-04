@@ -15,6 +15,10 @@ The buttons at the top right of the document and **View → Preview** switch bet
 
 The choice is remembered.
 
+## Preview font
+
+In Birchpad 0.9.1, **Settings → Preferences… → Preview** sets the preview font and size independently of the editor. It changes Markdown prose and the default labels in PlantUML. Use an installed font. An empty name or a size of 0 keeps the original default; custom sizes are 4–72.
+
 ## Markdown
 
 The page is rendered from the Markdown document: headings, lists, tables, highlighted code, quotes. Links open in the browser, links to files in Birchpad. Images are read only from files next to the document, never downloaded from the web.
