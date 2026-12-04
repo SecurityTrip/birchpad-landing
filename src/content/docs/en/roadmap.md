@@ -44,7 +44,7 @@ Everything Phases 1–5 did differently or left for later. The phase ships in se
 - **✓ 0.8.1**: a floating Find window, file operations in the workspace tree and a French interface.
 - **✓ 0.8.2**: a Spanish interface, macOS DMG and PKG packages and preparation of WinGet submissions for the MSI.
 - **✓ 0.8.3**: fixes to XML validation and automatic updates on macOS.
-- **0.9.0**: multi-gigabyte files, CSV and JSON viewers, remote editing over SSH/SFTP, Vim mode.
+- **0.9.0**: read-only viewing and search for multi-gigabyte UTF-8 files, CSV and JSON viewers, editing existing files over SFTP through OpenSSH, and opt-in Vim mode.
 - **1.0.0**: closing the phase.
 
 ## Releases
