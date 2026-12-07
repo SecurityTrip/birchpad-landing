@@ -9,7 +9,7 @@ Panels dock to the left, right or bottom of the documents. Several panels on one
 |---|---|---|
 | Document List | **View** | The open documents with their paths. Click to show one, middle-click to close it, click a heading to sort. |
 | Function List | **View** | The document's classes, functions, methods and sections as a tree, for 28 languages including Markdown headings. Follows edits, highlights the definition the caret is in, filters and sorts. |
-| Document Map | **View** | The whole document in miniature in its syntax colors, the visible part framed. Click outside the frame to jump to a place, or drag the frame without losing the point you grabbed (since 0.9.2). |
+| Document Map | **View** | The minimap sits at the right edge of the focused text editor without replacing the Function List. Drag its frame to scroll, hover over the map to preview lines, and select a marker to jump to it. Set the width in **Preferences → Appearance** (since 0.9.2). |
 | Folder as Workspace | **File → Open Folder as Workspace…** | Folders as trees, kept current as files come and go. Double-click opens a file. Its menu copies paths, runs Find in Files in a folder, opens the file manager or a terminal. |
 | Project 1–3 | **View → Project** | Projects of folders and files in Notepad++'s `.workspace` files, so a project opens in both editors. Saved as soon as they change. |
 | Clipboard History | **Edit** | Texts copied in Birchpad and other programs, newest first. Double-click to paste. |
