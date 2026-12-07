@@ -46,6 +46,7 @@ Everything Phases 1–5 did differently or left for later. The phase ships in se
 - **✓ 0.8.3**: fixes to XML validation and automatic updates on macOS.
 - **0.9.0**: read-only viewing and search for multi-gigabyte UTF-8 files, CSV and JSON viewers, editing existing files over SFTP through OpenSSH, and opt-in Vim mode.
 - **0.9.1**: separate font and size preferences for Markdown and PlantUML preview.
+- **0.9.2**: restores window size, maximized state, dock widths and expanded folders, and adds an inline Document Map with hover previews and markers for search, bookmarks and diagnostics.
 - **1.0.0**: closing the phase.
 
 ## Releases
