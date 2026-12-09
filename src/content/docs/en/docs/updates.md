@@ -38,8 +38,10 @@ The `UpdateMode`, `UpdateStatistics`, `UpdateChannel` and `UpdateUrl` policies s
 ## Notification center
 
 In Birchpad 0.9.3 and later, open **Help → Birchpad Notifications** to see
-unread project notices and saved history, mark notices as read or check now.
-Birchpad matches signed notices by OS, release version and build channel on
-your device. It does not report that information or what you read.
-Stop receiving new notices under **Preferences → Updates → Receive Birchpad notifications**.
-This does not change automatic update checks.
+unread project notices and saved history. Opening the center marks notifications
+read and clears the unread badge. Birchpad matches the signed feed by OS, release
+version, and build channel on your device.
+
+Preferences → Updates has separate switches for receiving notifications and
+sending notification statistics. The statistics switch is on by default and covers
+delivery, display in the center, and clicks on notice links. It is not install statistics.

@@ -23,6 +23,12 @@ or read receipt. Like other HTTP requests it exposes your network address. Histo
 and read status stay on your device. Turn receiving off in **Preferences → Updates →
 Receive Birchpad notifications** or disable online features.
 
+Notification statistics are sent separately by default: delivery, display in
+the center, and clicks on notice links. These requests contain only the notice ID,
+event type, and a random per-event ID for retries. No installation ID or notice text
+is sent. Turn this off in **Preferences → Updates → Send notification statistics**.
+Unsent entries are discarded. Debug notices never send statistics.
+
 ## Install statistics
 
 The request includes a random install ID, Birchpad version, update channel, platform, how PlantUML was installed and the version of the Birchpad component if present. Birchpad creates the ID on the first check with statistics enabled and stores it in `state.toml`. The ID is independent of the computer and user.
