@@ -14,6 +14,14 @@ Language servers are programs you configure. Birchpad starts them on your comput
 
 GitHub receives the network address and time of requests for files it serves. These requests are covered by [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
+### Announcements in 0.9.3 and later
+
+When enabled, Birchpad checks the public announcements feed about every 15 minutes while open.
+The separate GET sends a generic Birchpad User-Agent and, if available, the feed's cache validator,
+not an installation ID or a request body. The connection exposes the usual network address.
+Shown IDs stay on your device. Turn announcements off in Preferences → Updates or disable online
+features; update checks are controlled separately.
+
 ## Install statistics
 
 The request includes a random install ID, Birchpad version, update channel, platform, how PlantUML was installed and the version of the Birchpad component if present. Birchpad creates the ID on the first check with statistics enabled and stores it in `state.toml`. The ID is independent of the computer and user.

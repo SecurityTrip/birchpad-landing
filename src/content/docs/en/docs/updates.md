@@ -34,3 +34,10 @@ Each release comes with SHA-256 checksums, an SBOM and GitHub build provenance; 
 ## For administrators
 
 The `UpdateMode`, `UpdateStatistics`, `UpdateChannel` and `UpdateUrl` policies set the same so that users cannot change it. The MSI does not update itself; the administrator updates it. See [For administrators](/en/docs/admin/).
+
+## Project announcements
+
+Starting with Birchpad 0.9.3, the editor can show a short message from the project in its own
+window. Announcements are independent of update checks and are shown only once per announcement.
+Disable them in **Preferences → Updates → Show Birchpad announcements**. The notice request does
+not send an installation identifier.
