@@ -34,3 +34,14 @@ Each release comes with SHA-256 checksums, an SBOM and GitHub build provenance; 
 ## For administrators
 
 The `UpdateMode`, `UpdateStatistics`, `UpdateChannel` and `UpdateUrl` policies set the same so that users cannot change it. The MSI does not update itself; the administrator updates it. See [For administrators](/en/docs/admin/).
+
+## Notification center
+
+In Birchpad 0.9.3 and later, open **Help → Birchpad Notifications** to see
+unread project notices and saved history. Opening the center marks notifications
+read and clears the unread badge. Birchpad matches the signed feed by OS, release
+version, and build channel on your device.
+
+Preferences → Updates has separate switches for receiving notifications and
+sending notification statistics. The statistics switch is on by default and covers
+delivery, display in the center, and clicks on notice links. It is not install statistics.
