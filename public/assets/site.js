@@ -49,6 +49,16 @@
     const version = rel.tag_name.replace(/^v/, "");
     const assetFor = (suffix) => rel.assets.find((x) => x.name === `birchpad-${version}-${suffix}`);
     document.querySelectorAll("[data-version]").forEach((el) => { el.textContent = version; });
+    const stableParts = (value) => /^\d+\.\d+\.\d+$/.test(value) ? value.split(".").map(Number) : null;
+    const stable = stableParts(version);
+    if (!rel.draft && !rel.prerelease && stable) {
+      document.querySelectorAll("[data-release-feature]").forEach((el) => {
+        const since = stableParts(el.dataset.releaseFeature);
+        if (!since) return;
+        const firstDifferent = stable.findIndex((part, i) => part !== since[i]);
+        el.hidden = firstDifferent >= 0 && stable[firstDifferent] < since[firstDifferent];
+      });
+    }
     links().forEach((a) => {
       const suffix = a.dataset.asset;
       const asset = assetFor(suffix) || (suffix === "macos.dmg" && assetFor("macos.zip"));

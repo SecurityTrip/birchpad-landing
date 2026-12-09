@@ -7,7 +7,8 @@ import { runInNewContext } from "node:vm";
 const script = readFileSync(new URL("../public/assets/site.js", import.meta.url), "utf8");
 const fallback = "/old-macos.zip";
 
-async function macLinks(version, names) {
+async function landing(version, names, flags = {}) {
+  const feature = { dataset: { releaseFeature: "0.9.3" }, hidden: true };
   const size = {};
   const card = { dataset: { asset: "macos.dmg" }, href: fallback, querySelector: () => size };
   const primary = { dataset: {}, querySelector: () => ({}) };
@@ -22,19 +23,34 @@ async function macLinks(version, names) {
         return null;
       },
       querySelectorAll(selector) {
+        if (selector === "[data-release-feature]") return [feature];
         return selector === "[data-asset]" ? [primary, card] : [];
       },
     },
     async fetch() {
       return { ok: true, json: async () => ({
         tag_name: "v" + version,
+        ...flags,
         assets: names.map(name => ({ name, browser_download_url: "/" + name, size: 1048576 })),
       }) };
     },
   });
   await setImmediate();
-  return [primary.href, card.href, size.textContent];
+  return { links: [primary.href, card.href, size.textContent], featureHidden: feature.hidden };
 }
+
+async function macLinks(version, names) {
+  return (await landing(version, names)).links;
+}
+
+test("notification center highlight waits for a published stable release", async () => {
+  for (const [version, flags] of [
+    ["0.9.2", {}], ["0.9.3", { draft: true }], ["0.9.3-rc.1", { prerelease: true }],
+  ]) assert.equal((await landing(version, [], flags)).featureHidden, true);
+  for (const version of ["0.9.3", "0.10.0", "1.0.0"]) {
+    assert.equal((await landing(version, [])).featureHidden, false);
+  }
+});
 
 test("macOS links prefer the current disk image to a ZIP", async () => {
   const dmg = "birchpad-0.8.2-macos.dmg";
