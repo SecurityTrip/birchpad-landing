@@ -35,9 +35,11 @@ Each release comes with SHA-256 checksums, an SBOM and GitHub build provenance; 
 
 The `UpdateMode`, `UpdateStatistics`, `UpdateChannel` and `UpdateUrl` policies set the same so that users cannot change it. The MSI does not update itself; the administrator updates it. See [For administrators](/en/docs/admin/).
 
-## Project announcements
+## Notification center
 
-Starting with Birchpad 0.9.3, the editor can show a short message from the project in its own
-window. Announcements are independent of update checks and are shown only once per announcement.
-Disable them in **Preferences → Updates → Show Birchpad announcements**. The notice request does
-not send an installation identifier.
+In Birchpad 0.9.3 and later, open **Help → Birchpad Notifications** to see
+unread project notices and saved history, mark notices as read or check now.
+Birchpad matches signed notices by OS, release version and build channel on
+your device. It does not report that information or what you read.
+Stop receiving new notices under **Preferences → Updates → Receive Birchpad notifications**.
+This does not change automatic update checks.
