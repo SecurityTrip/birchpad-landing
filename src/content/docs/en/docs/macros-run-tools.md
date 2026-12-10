@@ -53,6 +53,13 @@ line = "https://en.wikipedia.org/wiki/Special:Search?search=$(CURRENT_WORD)"
 - **… → Generate from Files…**: hashes of chosen files in a window, as Notepad++ shows them, with Copy and Open in New Document (in `sha256sum` format).
 - **Base64 Encode** and Decode, **URL Encode** and Decode, **ASCII to HEX** and back: on every selection at once, as one undo step.
 
+## File tools in 0.9.4
+
+- **Tools → Compare Files…** opens two or three read-only panes for local text files. Add files by picking or dropping them, then pick a file in each pane from the searchable list. Switch between whole-line and inline marks. Each file can be up to 4 MiB and 100,000 lines.
+- **Tools → Convert JSON to YAML** and **Convert YAML to JSON** open an editable result in a new tab without changing the source.
+- **Plugins → Show CSV Viewer** displays the active CSV as a table. **View → Show Symbol → Highlight CSV Columns** controls column shading in the text editor.
+- **Plugins → Open Large CSV…** opens saved UTF-8 exports without loading them into the editor. Jump to a row or select a cell to inspect it. JSON can be shown formatted (the preview is capped at 8 MiB); save the value to export the complete original field.
+
 ## Printing
 
 **File → Print…** (<kbd>Ctrl</kbd>+<kbd>P</kbd>) opens a print preview: the pages one at a time, as they will be printed, with **Page Setup…** and **Print…**. A selection prints alone, with its line numbers.
