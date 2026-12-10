@@ -7,8 +7,8 @@ import { runInNewContext } from "node:vm";
 const script = readFileSync(new URL("../public/assets/site.js", import.meta.url), "utf8");
 const fallback = "/old-macos.zip";
 
-async function landing(version, names, flags = {}) {
-  const feature = { dataset: { releaseFeature: "0.9.3" }, hidden: true };
+async function landing(version, names, flags = {}, releaseFeature = "0.9.3") {
+  const feature = { dataset: { releaseFeature }, hidden: true };
   const size = {};
   const card = { dataset: { asset: "macos.dmg" }, href: fallback, querySelector: () => size };
   const primary = { dataset: {}, querySelector: () => ({}) };
@@ -50,6 +50,13 @@ test("notification center highlight waits for a published stable release", async
   for (const version of ["0.9.3", "0.10.0", "1.0.0"]) {
     assert.equal((await landing(version, [])).featureHidden, false);
   }
+});
+
+test("file tools highlight waits for a published 0.9.4 release", async () => {
+  for (const [version, flags] of [
+    ["0.9.3", {}], ["0.9.4", { draft: true }], ["0.9.4-nightly.1", { prerelease: true }],
+  ]) assert.equal((await landing(version, [], flags, "0.9.4")).featureHidden, true);
+  assert.equal((await landing("0.9.4", [], {}, "0.9.4")).featureHidden, false);
 });
 
 test("macOS links prefer the current disk image to a ZIP", async () => {

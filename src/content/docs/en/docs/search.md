@@ -37,6 +37,8 @@ Separately from searching, a word can be colored with five styles: **Search → 
 
 `!` excludes files, `!\folder` a folder, `!+\folder` a folder at any depth. Options: **In all sub-folders**, **In hidden folders** and **Follow current doc.** (the current file's folder).
 
+Since 0.9.4, entering or picking a folder keeps that folder and turns off **Follow current doc.** Turn the checkbox back on to follow the current file again. In the floating search window, narrowing it moves the buttons below the fields.
+
 Open documents are searched with their unsaved changes, and replacing in them is undone like any edit. Other files are written back in their own encoding, with their byte order mark and line endings. Binary files are skipped. **Stop** ends a long search, keeping what it found.
 
 ## Incremental search
