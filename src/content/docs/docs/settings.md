@@ -44,7 +44,9 @@ ansi-encoding = "windows-1251"
 
 | Ключ | По умолчанию | Значение |
 |---|---|---|
-| `theme` | `"Default"` | Тема при запуске: `Default`, `Dark` или имя файла из папки `themes` без расширения. |
+| `workbench` | `true` | С версии 0.9.5: компоновка Workbench. Значение `false` возвращает классическую компоновку, не меняя тему. |
+| `workbench-tools` | `["folders", "documents", "find", "terminal", "commits"]` | Закреплённые инструменты Workbench по порядку. Пустой список ничего не закрепляет. |
+| `theme` | `"Default"` | Тема при запуске: `Default`, `Dark`, `Birch`, `Forest` или имя файла из папки `themes` без расширения. |
 | `language` | `"auto"` | Язык интерфейса: `en`, `ru`, `de`, `fr`, `es` или `auto` (как в системе). |
 | `native-lang` | `""` | Файл перевода Notepad++ (например, `localization/german.xml` из папки Notepad++): его названия меню и команд важнее встроенных. |
 | `interface` | `"theme"` | Цвета меню, вкладок, панелей и диалогов: `theme` (как в теме), `light`, `dark` или `system`. |

@@ -29,9 +29,9 @@ Birchpad moves fast, and this documentation describes its latest version. If som
 - [Settings](/en/docs/settings/) — where the files are and what each `settings.toml` key means.
 - [Themes and styles](/en/docs/themes/) — built-in themes, Notepad++ themes, your own theme file.
 - [Keyboard shortcuts](/en/docs/shortcuts/) — the full table for Windows, Linux and macOS.
-- [Macros, Run and Tools](/en/docs/macros-run-tools/) — recording, running programs, hashes and encodings.
+- [Macros, Run and Tools](/en/docs/macros-run-tools/) — recording, running programs, hashes, encodings and file comparison.
 - [User languages and auto-completion](/en/docs/udl-and-completion/) — Notepad++ UDL and API files.
-- [Plugins and scripts](/en/docs/plugins/) — JSON, XML, Hex, Compare, Spell Checker; your own plugins and scripts.
+- [Plugins and scripts](/en/docs/plugins/) — JSON, XML, Hex, Spell Checker; your own plugins and scripts.
 
 ## Reference
 

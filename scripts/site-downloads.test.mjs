@@ -59,6 +59,21 @@ test("file tools highlight waits for a published 0.9.4 release", async () => {
   assert.equal((await landing("0.9.4", [], {}, "0.9.4")).featureHidden, false);
 });
 
+test("Workbench and the new download wait for published stable 0.9.5", async () => {
+  for (const [version, flags] of [
+    ["0.9.5", { draft: true }], ["0.9.5-rc.1", { prerelease: true }], ["0.9.5-nightly.1", {}],
+  ]) {
+    const { links, featureHidden } = await landing(version, [`birchpad-${version}-macos.dmg`], flags, "0.9.5");
+    assert.equal(featureHidden, true);
+    assert.deepEqual(links, [fallback, fallback, undefined]);
+  }
+  assert.equal((await landing("0.9.4", [], {}, "0.9.5")).featureHidden, true);
+  const dmg = "birchpad-0.9.5-macos.dmg";
+  const { links, featureHidden } = await landing("0.9.5", [dmg], {}, "0.9.5");
+  assert.equal(featureHidden, false);
+  assert.deepEqual(links, ["/" + dmg, "/" + dmg, "1.0 MB"]);
+});
+
 test("macOS links prefer the current disk image to a ZIP", async () => {
   const dmg = "birchpad-0.8.2-macos.dmg";
   assert.deepEqual(await macLinks("0.8.2", ["birchpad-0.8.2-macos.zip", dmg]),

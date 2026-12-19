@@ -13,6 +13,8 @@ cargo build -p birchpad --release
 cargo test --workspace           # тесты
 ```
 
+Для 0.9.5 закреплён Rust 1.100. Для локальной сборки без полных отладочных символов используйте `cargo run -p birchpad --profile dev-lean`; в стеке останутся имена файлов и номера строк.
+
 На Debian и Ubuntu сначала поставьте библиотеки для сборки:
 
 ```bash

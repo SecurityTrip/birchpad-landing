@@ -9,6 +9,7 @@ A theme sets the colors of the editor and the whole window: tabs, panels, menus 
 
 - **Default**: Notepad++'s default colors.
 - **Dark**: dark text and interface.
+- **Birch** and **Forest** (since 0.9.5): light and dark palettes. Like other themes, they are independent of whether the Workbench layout is on.
 
 Notepad++ XML themes work as they are: put the file in the `themes` folder next to the settings, or use **Settings → Import → Import Style Themes…**. Scintilla style colors are matched to Birchpad's highlighting by their names. Fonts are not taken from themes yet.
 

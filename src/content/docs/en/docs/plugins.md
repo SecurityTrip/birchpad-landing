@@ -31,7 +31,7 @@ Notepad++ plugins are Windows DLLs, and Birchpad does not load them. Birchpad pl
 
 ### Compare
 
-It works as ComparePlus: **Compare** puts the active document beside the document of the other view or the previous tab. Blank rows keep the lines both documents have side by side, what differs within a changed line is marked too, and the differences are marked along the scrollbar. A moment after either document changes, they are compared again.
+Starting with 0.9.5, find these commands under **Tools → Compare**; in 0.9.4 they were under **Plugins**. **Quick Compare Tabs** puts the active document beside the document of the other view or the previous tab. To choose another open document, use **Compare Tabs…** or the tab's **Compare with…**. For files on disk, use the [separate comparison window](/en/docs/macros-run-tools/#file-tools-in-094). Blank rows keep the lines both documents have side by side, what differs within a changed line is marked too, and the differences are marked along the scrollbar. A moment after either document changes, they are compared again.
 
 - **Diff since Last Save**, **Compare to Clipboard** and **Diff to Git HEAD** compare the document with its file, the clipboard or Git's last commit.
 - **Next Difference** and **Previous Difference** move between them, **Clear Results** removes the marks.

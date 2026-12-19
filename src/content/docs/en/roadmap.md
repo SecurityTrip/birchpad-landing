@@ -49,6 +49,7 @@ Everything Phases 1–5 did differently or left for later. The phase ships in se
 - **0.9.2**: restores window size, maximized state, dock widths and expanded folders, and adds an inline Document Map with hover previews and markers for search, bookmarks and diagnostics.
 - **0.9.3**: a project notification center with unread history and a signed feed, independent of updates.
 - **0.9.4**: two- or three-pane file comparison, JSON/YAML conversion, CSV column shading and a viewer for multi-gigabyte CSV exports.
+- **0.9.5**: Workbench, a customizable tool rail, Git status and local commits in the workspace, and one Compare menu.
 - **1.0.0**: closing the phase.
 
 ## Releases
