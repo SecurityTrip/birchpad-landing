@@ -55,10 +55,12 @@ line = "https://en.wikipedia.org/wiki/Special:Search?search=$(CURRENT_WORD)"
 
 ## File tools in 0.9.4
 
-- **Tools → Compare Files…** opens two or three read-only panes for local text files. Add files by picking or dropping them, then pick a file in each pane from the searchable list. Switch between whole-line and inline marks. Each file can be up to 4 MiB and 100,000 lines.
+- **Tools → Compare → Compare Files…** (before 0.9.5: **Tools → Compare Files…**) opens two or three read-only panes for local text files. Add files by picking or dropping them, then pick a file in each pane from the searchable list. Switch between whole-line and inline marks. Each file can be up to 4 MiB and 100,000 lines.
 - **Tools → Convert JSON to YAML** and **Convert YAML to JSON** open an editable result in a new tab without changing the source.
 - **Plugins → Show CSV Viewer** displays the active CSV as a table. **View → Show Symbol → Highlight CSV Columns** controls column shading in the text editor.
 - **Plugins → Open Large CSV…** opens saved UTF-8 exports without loading them into the editor. Jump to a row or select a cell to inspect it. JSON can be shown formatted (the preview is capped at 8 MiB); save the value to export the complete original field.
+
+Starting with 0.9.5, **Tools → Compare** groups both comparison modes. Choose **Compare with…** in a file-tree menu to pick the second file. To compare open documents including unsaved edits, choose **Compare Tabs…** or **Compare with…** from a tab.
 
 ## Printing
 
