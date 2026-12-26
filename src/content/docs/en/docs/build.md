@@ -13,7 +13,7 @@ cargo build -p birchpad --release
 cargo test --workspace           # tests
 ```
 
-Birchpad 0.9.5 pins Rust 1.100. Use `cargo run -p birchpad --profile dev-lean` for a local build without full debug symbols; stack traces still show file names and line numbers.
+Birchpad 0.9.6 pins Rust 1.100. Use `cargo run -p birchpad --profile dev-lean` for a local build without full debug symbols; stack traces still show file names and line numbers.
 
 On Debian and Ubuntu, install the build libraries first:
 

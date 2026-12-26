@@ -22,6 +22,10 @@ A folder dropped on the window or given on the [command line](/en/docs/command-l
 
 Starting with 0.9.5, the narrow rail on the left opens the terminal, search, documents and other tools even with no folder open. Click a visible tool again to hide it. The gear opens **Settings → Preferences… → Appearance**; use **Workbench tool rail** to pin and reorder your tools. Turn off **Workbench layout** to return to the classic layout without changing your theme.
 
+### Terminal
+
+**View → Terminal** opens the system shell (or your configured shell). In **Settings → Preferences… → Terminal**, choose the terminal's font family and size independently: an empty family and size 0 inherit the editor typography, an explicit size of 4–72 pixels ignores editor zoom. This resizes the running shell without restarting it.
+
 ### Git in a workspace
 
 Open a Git worktree with **File → Open Folder as Workspace…**. The tree marks new, modified, staged and conflicted files; collapsed folders also show changes underneath them. **Commits** on the rail shows working-tree changes, staged changes and recent commits. Stage or unstage individual files there. Commits are local: Birchpad neither stages other changes nor pushes.
