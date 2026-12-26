@@ -203,10 +203,23 @@ See [Sessions and backup](/en/docs/sessions/).
 |---|---|---|
 | `folder` | `""` | The folder whose `settings.toml`, `keymap.toml`, themes and the rest Birchpad uses from the next start. Only the local settings file can set it. |
 
+### `[terminal]`
+
+| Key | Default | Meaning |
+|---|---|---|
+| `shell` | `""` | Shell command line; empty uses the system shell. |
+| `scrollback` | `10000` | Lines kept above the screen, up to 100000. |
+| `font-family` | `""` | A terminal font family; empty inherits the editor family. |
+| `font-size` | `0` | Inherit the editor size including zoom, or choose an independent 4–72 pixels. |
+
+Set these in **Preferences → Terminal**. Typography changes resize the live terminal without restarting its shell.
+
 ### `[preview]`
 
 | Key | Default | Meaning |
 |---|---|---|
+| `font-family` | `""` | Preview font family; empty keeps the renderer default. |
+| `font-size` | `0` | Base preview font size 4–72, or default at 0. |
 | `plantuml` | `"plantuml"` | What draws PlantUML: the `plantuml` command (or a path to it), or a path to `plantuml.jar`. With `plantuml`, the PlantUML Birchpad installed is used too. |
 | `plantuml-layout` | `"automatic"` | What lays diagrams out: `automatic` (Graphviz when installed, else smetana), `smetana`, `graphviz` or `elk`. |
 | `plantuml-include-path` | `""` | Folders `!include` looks in after the document's, separated as in `PATH`. |
@@ -229,6 +242,17 @@ See [Markdown and PlantUML preview](/en/docs/preview/).
 | `footer-left`, `footer-center`, `footer-right` | `""` | The footer's parts. |
 
 See [Printing](/en/docs/macros-run-tools/#printing).
+
+### `[spell]`
+
+| Key | Default | Meaning |
+|---|---|---|
+| `languages` | `""` | Installed dictionary IDs separated by commas, e.g. `en_US, ru_RU`; empty uses the selected dictionary. |
+| `check` | `"comments-and-strings"` | In code, check `comments-and-strings`, `comments`, `strings`, or `all`. |
+| `ignore-numbers`, `ignore-all-caps`, `ignore-capitals-inside`, `ignore-underscores`, `ignore-one-letter`, `ignore-addresses` | `true` | Skip words of the corresponding kind. |
+| `ignore-capital-start` | `false` | Skip words beginning with a capital letter. |
+
+See [Spell Checker](/en/docs/plugins/#spell-checker).
 
 ### `[updates]`
 

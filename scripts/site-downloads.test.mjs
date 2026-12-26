@@ -90,3 +90,17 @@ test("a release without a matching macOS download keeps the fallback", async () 
   assert.deepEqual(await macLinks("0.8.2", ["birchpad-0.8.2-macos.pkg"]),
     [fallback, fallback, undefined]);
 });
+
+test("0.9.6 highlights and download links wait for a published stable release", async () => {
+  const dmg = "birchpad-0.9.6-macos.dmg";
+  for (const [version, flags] of [
+    ["0.9.5", {}], ["0.9.6", { draft: true }], ["0.9.6-nightly.1", {}],
+    ["0.9.6-rc.1", { prerelease: true }],
+  ]) {
+    const { featureHidden } = await landing(version, [], flags, "0.9.6");
+    assert.equal(featureHidden, true);
+  }
+  const { links, featureHidden } = await landing("0.9.6", [dmg], {}, "0.9.6");
+  assert.equal(featureHidden, false);
+  assert.deepEqual(links, ["/" + dmg, "/" + dmg, "1.0 MB"]);
+});
