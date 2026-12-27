@@ -44,10 +44,14 @@ It works as DSpellCheck does in Notepad++:
 
 - **Spell Check Document Automatically** underlines misspelled words;
 - **Find Next Misspelling** and **Find Previous Misspelling** move between them;
-- suggestions show in the completion list;
+- suggestions show in the completion list and on right-clicking a misspelled word (including **Add Word to Dictionary**);
 - **Add Word to Dictionary** and **Dictionary Language**.
 
 US English works out of the box, with a dictionary made from SCOWL that ships with Birchpad. For other languages use **Download Languages…**, or put Hunspell `.aff` and `.dic` files in the `dictionaries` folder next to the settings (**Open Dictionaries Folder**), from the [LibreOffice dictionaries repository](https://github.com/LibreOffice/dictionaries) for example.
+
+The downloadable catalog includes German (`de_DE`), French (`fr_FR`), Spanish (`es_ES`) and Russian (`ru_RU`). Hunspell pairs are decoded using the declared `SET` encoding, including KOI8-R and Windows-1251. Unsupported or malformed encodings produce an error rather than silently corrupting the dictionary.
+
+Enter installed dictionary IDs separated by commas (for example `en_US, ru_RU`) in **Languages checked together**. A word is accepted if any of those dictionaries accepts it; an empty field uses the selected dictionary.
 
 **Settings → Preferences… → Spell Checker** checks several languages together, chooses which words are left alone (with digits, in capitals, with a capital inside or at the start, with underscores, single letters, addresses) and what of code is checked: comments, strings, both, or all.
 

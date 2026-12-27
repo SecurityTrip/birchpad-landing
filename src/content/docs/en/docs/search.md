@@ -27,6 +27,10 @@ Separately from searching, a word can be colored with five styles: **Search → 
 
 **Find All in Current Document** and **Find All in All Opened Documents** list the lines with matches in the search results panel. Searches stack and fold. Double-click or <kbd>F4</kbd> / <kbd>Shift</kbd>+<kbd>F4</kbd> go to the matches, <kbd>F7</kbd> shows or hides the panel, <kbd>Del</kbd> removes the selected result.
 
+Since 0.9.6, **Find All in Current Document** shows matches progressively, while the editor remains responsive. **Stop** retains the results found so far. Drag the vertical scrollbar, or the horizontal scrollbar with **Wrap Long Lines** off. Use Ctrl/Cmd-click to toggle result lines, Shift-click or Shift+Up/Down to select a range, and Ctrl/Cmd+A to include all matching lines even in folded groups. Ctrl/Cmd+C or **Copy Selected Lines** copies the displayed excerpts (up to 16 KiB per preview), in panel order, without headings or line numbers.
+
+Click × on a search heading to remove only that search (and stop it if still running). With focus in the results, Esc hides the panel and restores editor focus; F7 restores the remaining history. For [large read-only logs](/en/docs/editing/#large-read-only-logs), use Find All in the log itself: the all-open-documents command skips log tabs and reports their count. Stopping a log search retains partial results but disables jumps from that group.
+
 ## Find in Files
 
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> finds and replaces in the files of a folder. Filters work as in Notepad++:

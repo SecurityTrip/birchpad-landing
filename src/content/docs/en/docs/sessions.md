@@ -19,6 +19,8 @@ Without backups, quitting asks about each modified document (Save, Don't Save, C
 
 The session lives in the data folder (see [Settings](/en/docs/settings/#where-files-live)): `session.toml`, the previous one as `session.toml.bak`, and the copies in the `backup` folder. Only your account can read them.
 
+Since 0.9.6, concurrent instances use separate recovery sessions. On startup Birchpad can recover drafts from sessions of closed instances without overwriting active ones. If a final backup fails, the window stays open; if you edit during a save, newer unsaved changes remain in the document. The `sessions/` directory holds independent session slots and their backups.
+
 ## Session files
 
 **File → Save Session…** writes the open files with their positions, bookmarks, folds and languages (no unsaved text). **File → Load Session…** and `-openSession` open such a file next to what is open.

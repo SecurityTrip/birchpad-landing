@@ -40,6 +40,14 @@ The **Window** menu lists the active view’s documents, sorts them by name, pat
 - **Recent Files → Restore Recent Closed File** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd>) and **Open All Recent Files**.
 - **Edit → Set Read-Only** keeps the document from being edited.
 
+## Large read-only logs
+
+Since 0.9.6, opening or dropping a local file larger than 2 GiB opens a protected log tab. **File → Open Large File Read-Only…** also opens smaller files this way. A bounded fragment is read on demand without copying the whole file; a line index grows in the background. Use Ctrl+G for indexed lines or byte offsets, scroll normally, or jump to the end with Ctrl+End. Long lines scroll horizontally in fragments. Refresh explicitly reopens the source if a change is detected; there is no automatic tail-follow in this mode.
+
+Select and copy visible text. Ctrl+F, F3 and Shift+F3 navigate exact, case-sensitive UTF-8 matches; Find All streams results. Regular expressions support nonempty, case-sensitive, line-local matches; cross-line patterns, anchors, lookaround, backreferences and inline flags are unsupported. Invalid UTF-8 or lines over 128 KiB stop regex scanning. UTF-16 is refused; invalid UTF-8 is displayed with replacement characters.
+
+Save All skips protected log tabs; whole-file printing and HTML export are unavailable, but selected text can be printed. For details see [Find and replace](/en/docs/search/#search-results-panel).
+
 ## Window modes
 
 **View → Always on Top**, **Toggle Full Screen Mode** (<kbd>F11</kbd>), **Post-It** (<kbd>F12</kbd>: the text alone, without menus, tabs and panels) and **Distraction Free Mode** (the text in a column in the middle). A button in the corner leaves the last two. **Move to New Instance** and **Open in New Instance** open the file in a Birchpad of its own.
