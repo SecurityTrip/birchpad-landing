@@ -47,7 +47,7 @@ See [For administrators](/en/docs/admin/).
 | `workbench` | `true` | Since 0.9.5: the Workbench layout. Set `false` for the classic layout without changing the theme. |
 | `workbench-tools` | `["folders", "documents", "find", "terminal", "commits"]` | Pinned Workbench tools, in order. An empty list pins nothing. |
 | `theme` | `"Default"` | Theme at startup: `Default`, `Dark`, `Birch`, `Forest`, or a file name from the `themes` folder without its extension. |
-| `language` | `"auto"` | Interface language: `en`, `ru`, `de`, `fr`, `es`, or `auto` (the system's). |
+| `language` | `"auto"` | Interface language: `en`, `ru`, `de`, `fr`, `es`, `ko`, or `auto` (the system's). |
 | `native-lang` | `""` | A Notepad++ translation file (such as `localization/german.xml` of a Notepad++ folder) whose menu and command names come before Birchpad's. |
 | `interface` | `"theme"` | Colors of menus, tabs, panels and dialogs: `theme` (the theme's), `light`, `dark` or `system`. |
 | `title-file-name-only` | `false` | Only the file name in the title bar, without the path. |

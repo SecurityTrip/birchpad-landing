@@ -104,3 +104,17 @@ test("0.9.6 highlights and download links wait for a published stable release", 
   assert.equal(featureHidden, false);
   assert.deepEqual(links, ["/" + dmg, "/" + dmg, "1.0 MB"]);
 });
+
+test("0.9.7 highlights and download links wait for a published stable release", async () => {
+  const dmg = "birchpad-0.9.7-macos.dmg";
+  for (const [version, flags] of [
+    ["0.9.6", {}], ["0.9.7", { draft: true }], ["0.9.7-nightly.1", {}],
+    ["0.9.7-rc.1", { prerelease: true }],
+  ]) {
+    const { featureHidden } = await landing(version, [], flags, "0.9.7");
+    assert.equal(featureHidden, true);
+  }
+  const { links, featureHidden } = await landing("0.9.7", [dmg], {}, "0.9.7");
+  assert.equal(featureHidden, false);
+  assert.deepEqual(links, ["/" + dmg, "/" + dmg, "1.0 MB"]);
+});
