@@ -54,6 +54,8 @@ Save All skips protected log tabs; whole-file printing and HTML export are unava
 
 On Windows and macOS the window can minimize to the system tray (**Settings → Preferences… → MISC**). The first time the window is closed, Birchpad asks whether to minimize it to the tray or to close; the answer can be changed there too. **File → Exit** always closes.
 
+Since 0.9.7, opening a file from Windows Explorer while Birchpad is hidden in the tray restores the existing window. On macOS, double-clicking a file or using Finder’s Open With opens it both when Birchpad is already running and when it starts.
+
 Under the menus is a toolbar with Notepad++’s buttons. Its size and visibility are in Preferences, its buttons and their order in `toolbar.buttons`.
 
 ## Command palette

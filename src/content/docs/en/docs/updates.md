@@ -45,3 +45,5 @@ version, and build channel on your device.
 Preferences → Updates has separate switches for receiving notifications and
 sending notification statistics. The statistics switch is on by default and covers
 delivery, display in the center, and clicks on notice links. It is not install statistics.
+
+Since 0.9.7, notices display Korean translations when the interface is Korean. The English translation is used if Korean is unavailable. The signed feed continues to work when translations for additional languages are added.

@@ -51,6 +51,7 @@ Everything Phases 1–5 did differently or left for later. The phase ships in se
 - **0.9.4**: two- or three-pane file comparison, JSON/YAML conversion, CSV column shading and a viewer for multi-gigabyte CSV exports.
 - **0.9.5**: Workbench, a customizable tool rail, Git status and local commits in the workspace, and one Compare menu.
 - **0.9.6**: streaming search results and history controls, on-demand large log tabs, improved spell checking and terminal typography, and save/recovery safeguards.
+- **0.9.7**: Korean interface and notification translations, Finder and Windows tray file opening fixes, PlantUML preview and Linux D-Bus security fixes.
 - **1.0.0**: closing the phase.
 
 ## Releases
