@@ -20,6 +20,12 @@ description: Какой файл Birchpad скачать для Windows, macOS �
 
 Удалить установленный Birchpad можно в **Параметры Windows → Приложения → Установленные приложения**. Портативную копию достаточно удалить вместе с папкой.
 
+### Необязательная установка Birch Hub
+
+При установке Birchpad 1.0.0 для текущего пользователя в Windows x64 редактор может один раз предложить [Birch Hub](/hub/). Выберите **Оставить только Birchpad** или закройте карточку, чтобы продолжить без Hub. Это не изменит настройки обновлений редактора.
+
+Чтобы установить панель, нажмите **Установить Birch Hub**. После загрузки и проверки файла подтвердите действие кнопкой **Запустить установщик**. Установленную панель можно открыть через **? → Birch Hub…**. В портативной и MSI-версиях автоматического предложения нет.
+
 ## macOS
 
 Обе сборки подходят для macOS 10.15.7 и новее на Apple silicon и Intel.
@@ -53,7 +59,7 @@ description: Какой файл Birchpad скачать для Windows, macOS �
 - по подтверждению сборки GitHub (нужен [GitHub CLI](https://cli.github.com/)):
 
 ```sh
-gh attestation verify birchpad-0.8.3-windows-x64-setup.exe --repo SecurityTrip/Birchpad
+gh attestation verify birchpad-1.0.0-windows-x64-setup.exe --repo SecurityTrip/Birchpad
 ```
 
 В каждом релизе также есть SBOM — список всех зависимостей в формате CycloneDX (`…-sbom.cdx.json`).

@@ -20,6 +20,12 @@ Windows builds are not signed with a certificate yet, so SmartScreen asks on the
 
 To uninstall, use **Windows Settings → Apps → Installed apps**. A portable copy is removed with its folder.
 
+### Optional Birch Hub installation
+
+The per-user edition of Birchpad 1.0.0 on Windows x64 may offer [Birch Hub](/en/hub/) once. Select **Keep only Birchpad** or close the card to continue without Hub. Your editor update settings stay the same.
+
+To install the launcher, select **Install Birch Hub**. After Birchpad downloads and verifies the file, select **Run installer** to confirm. Open the installed launcher from **Help → Birch Hub…**. Portable and MSI installations skip the automatic offer.
+
 ## macOS
 
 Both builds support macOS 10.15.7 or later on Apple silicon and Intel.
@@ -53,7 +59,7 @@ Every release is built on GitHub's runners from the open source. Check that a fi
 - with GitHub's build provenance (needs the [GitHub CLI](https://cli.github.com/)):
 
 ```sh
-gh attestation verify birchpad-0.8.3-windows-x64-setup.exe --repo SecurityTrip/Birchpad
+gh attestation verify birchpad-1.0.0-windows-x64-setup.exe --repo SecurityTrip/Birchpad
 ```
 
 Every release also has an SBOM listing all dependencies in CycloneDX format (`…-sbom.cdx.json`).

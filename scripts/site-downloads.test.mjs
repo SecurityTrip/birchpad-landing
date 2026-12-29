@@ -118,3 +118,21 @@ test("0.9.7 highlights and download links wait for a published stable release", 
   assert.equal(featureHidden, false);
   assert.deepEqual(links, ["/" + dmg, "/" + dmg, "1.0 MB"]);
 });
+
+test("Birchpad 1.0.0 is available in both languages without the GitHub API", () => {
+  for (const path of ["/", "/en/"]) {
+    const page = readFileSync(new URL("../public" + path + "index.html", import.meta.url), "utf8");
+    const metadata = JSON.parse(page.match(/<script type="application\/ld\+json">([^]*?)<\/script>/)[1]);
+    const app = metadata["@graph"].find((entry) => entry["@type"] === "SoftwareApplication");
+    assert.equal(app.softwareVersion, "1.0.0");
+    assert.ok(app.inLanguage.includes("ko"));
+    assert.doesNotMatch(page, /\bbeta\b|бета/iu);
+    assert.equal(page.match(/data-version>1\.0\.0</g).length, 2);
+    assert.ok(page.includes('data-release-feature="1.0.0"'));
+    const files = [...page.matchAll(/data-asset="([^"]+)" href="([^"]+)"/g)];
+    assert.equal(new Set(files.map(([, suffix]) => suffix)).size, 8);
+    for (const [, suffix, url] of files) {
+      assert.equal(url, "https://github.com/SecurityTrip/Birchpad/releases/download/v1.0.0/birchpad-1.0.0-" + suffix);
+    }
+  }
+});

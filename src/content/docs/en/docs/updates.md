@@ -17,6 +17,10 @@ Copies installed through the per-user Windows EXE or the macOS PKG update automa
 
 In the window that announces an update, **Update** downloads the new version, checks it, installs it and restarts Birchpad with your documents, with a progress bar in the window; a download in the background shows its progress in the status bar. Don't show again turns update checks off. **Help → Set Updater Proxy…** (`updates.proxy`) sets a proxy for updates; by default Birchpad uses `HTTPS_PROXY` or `ALL_PROXY`, or the system's on Windows.
 
+## Birch Hub
+
+[Birch Hub](/en/hub/) updates separately from the editor. Showing the offer downloads neither the catalog nor the installer. If you choose to install Hub, Birchpad checks the catalog signature, the file size and its SHA-256. Starting Setup requires separate confirmation. Each app has its own installation statistics setting. [What the apps report](/en/privacy/).
+
 ## Channels
 
 | `updates.channel` | What arrives |
