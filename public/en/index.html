@@ -52,7 +52,7 @@
       "applicationCategory": "DeveloperApplication",
       "applicationSubCategory": "Text editor",
       "operatingSystem": "Windows, macOS 10.15.7+, Linux",
-      "softwareVersion": "0.9.7",
+      "softwareVersion": "1.0.0",
       "releaseNotes": "https://birchpad.ru/en/changelog/",
       "downloadUrl": "https://github.com/SecurityTrip/Birchpad/releases/latest",
       "license": "https://opensource.org/licenses/MIT",
@@ -62,7 +62,8 @@
         "en",
         "de",
         "fr",
-        "es"
+        "es",
+        "ko"
       ],
       "featureList": [
         "Pinned and colored tabs, split view, the Window menu",
@@ -107,10 +108,10 @@
         },
         {
           "@type": "Question",
-          "name": "How ready is it?",
+          "name": "Which version of Birchpad is stable?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is a beta: everything people usually open Notepad++ for is there, from Find in Files to themes, macros and plugins. Birchpad does what matters in Notepad++, and since 0.7.0 adds what Notepad++ does not have: a command palette, Go to File, syntax-aware selection. Version 0.8.0 added an LSP client, Git integration and an integrated terminal. Report bugs and ideas in GitHub Issues."
+            "text": "Birchpad 1.0.0 is a stable release for Windows, macOS and Linux. The editor runs and updates independently. Birch Hub is optional. Report bugs and suggest improvements in GitHub Issues."
           }
         },
         {
@@ -161,7 +162,8 @@
     <nav class="nav" aria-label="Sections">
       <a class="opt" href="#features">Features</a>
       <a class="opt" href="#roadmap">Roadmap</a>
-      <a href="/en/docs/">Docs</a>
+      <a class="docs-link" href="/en/docs/">Docs</a>
+      <a class="hub-link" href="/en/hub/"><span>Birch </span>Hub</a>
       <a class="opt" href="#download">Download</a>
       <a class="gh" href="https://github.com/SecurityTrip/Birchpad"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
       <a class="lang" href="/" hreflang="ru" lang="ru" title="Русский">RU</a>
@@ -174,7 +176,7 @@
 <div class="hero">
   <div class="wrap">
     <div>
-      <a class="eyebrow" href="/en/changelog/"><span class="dot"></span>Beta · version <span data-version>0.9.7</span></a>
+      <a class="eyebrow" href="/en/changelog/"><span class="dot"></span>Stable release <span data-version>1.0.0</span></a>
       <h1>A fast text editor <em>in the spirit of Notepad++</em></h1>
       <p class="lead">For Windows, macOS and Linux. Written in Rust, drawn on the GPU, with no browser engine inside. Free and open source.</p>
       <div class="cta">
@@ -209,7 +211,7 @@
     <ul>
       <li><b>51</b><span>languages with highlighting and folding</span></li>
       <li><b>3</b><span>systems: Windows, macOS, Linux</span></li>
-      <li><b>5</b><span>interface languages</span></li>
+      <li><b>6</b><span>interface languages</span></li>
       <li><b>$0</b><span>forever: MIT or Apache-2.0</span></li>
     </ul>
   </div>
@@ -219,11 +221,12 @@
   <div class="wrap">
     <p class="kicker">Features</p>
     <h2>Everything you open Notepad++ for</h2>
-    <p class="sub">The project's first goal is feature parity with Notepad++. All the everyday work is already there, from regular expressions to themes, macros and plugins.</p>
+    <p class="sub">Search a file or an entire project, record macros and customize the editor with themes and plugins.</p>
 
     <div class="grid">
       <article class="card">
-        <h3>In Birchpad 0.9.0</h3>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v4M6 3v18h5M14 3v5h4M9 11h4M9 15h2"/><circle cx="16.5" cy="16.5" r="3.5"/><path d="m19 19 3 3"/></svg></div>
+        <h3>Large files and SFTP</h3>
         <p>Open multi-gigabyte UTF-8 files for read-only viewing and search, edit existing files over SFTP through OpenSSH, view CSV and JSON alongside the text, and turn on Vim mode in Preferences.</p>
       </article>
       <article class="card">
@@ -423,45 +426,42 @@ Server <span class="f">--&gt;</span> Browser: <span class="s">200 OK</span>
     <p class="kicker">Download</p>
     <h2>Free on every system</h2>
     <p class="sub">Choose self-updating installers for Windows and macOS, an MSI for administrators, a macOS disk image or portable ZIPs for Windows and Linux. The <a href="/en/docs/install/">documentation</a> helps you choose.</p>
-    <p class="note" data-release-feature="0.9.7">New in 0.9.7: <a href="/en/docs/settings/">Korean interface</a> and <a href="/en/docs/updates/#notification-center">notification translations</a>, fixes for Finder and the Windows tray, and Linux D-Bus security improvements.</p>
-    <p class="note" data-release-feature="0.9.6">New in 0.9.6: <a href="/en/docs/search/#search-results-panel">streaming search and result history</a>, <a href="/en/docs/editing/#large-read-only-logs">on-demand log tabs</a>, improved spelling and independent terminal fonts.</p>
-    <p class="note" data-release-feature="0.9.5">New in 0.9.5: <a href="/en/docs/panels/#workbench">Workbench with a customizable tool rail and Git tools</a>, and both comparison modes together under Tools → Compare.</p>
-    <p class="note" data-release-feature="0.9.4">New in 0.9.4: <a href="/en/docs/macros-run-tools/#file-tools-in-094">compare files, convert JSON and YAML, and browse large CSV exports</a>.</p>
-    <p class="note" data-release-feature="0.9.3">Since 0.9.3: the <a href="/en/docs/updates/">Birchpad notification center</a> with history and an unread count.</p>
+    <p class="release-note" data-release-feature="1.0.0"><a href="/en/changelog/">New in 1.0.0</a> · Open an installed <a href="/en/hub/">Birch Hub</a> from the Help menu. On Windows x64, the editor may offer to install Hub once. Choose “Keep only Birchpad” to skip it.</p>
     <div class="dl-box">
       <div class="dl-head">
-        <p>Latest version: <span class="dl-ver">Birchpad <span data-version>0.9.7</span></span></p>
+        <p>Latest version: <span class="dl-ver">Birchpad <span data-version>1.0.0</span></span></p>
         <a href="https://github.com/SecurityTrip/Birchpad/releases">All releases and nightly builds →</a>
       </div>
       <div class="dl-list">
         <div class="os" data-os="windows">
           <h3><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM11.5 4.4L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>Windows</h3>
           <ul>
-            <li><a data-asset="windows-x64-setup.exe" href="https://github.com/SecurityTrip/Birchpad/releases/download/v0.9.7/birchpad-0.9.7-windows-x64-setup.exe"><span>Installer x64</span><span data-size>42 MB</span></a></li>
-            <li><a data-asset="windows-arm64-setup.exe" href="https://github.com/SecurityTrip/Birchpad/releases/download/v0.9.7/birchpad-0.9.7-windows-arm64-setup.exe"><span>Installer ARM64</span><span data-size>38 MB</span></a></li>
-            <li><a data-asset="windows-x64.msi" href="https://github.com/SecurityTrip/Birchpad/releases/download/v0.9.7/birchpad-0.9.7-windows-x64.msi"><span>MSI for administrators</span><span data-size>24 MB</span></a></li>
-            <li><a data-asset="windows-x64.zip" href="https://github.com/SecurityTrip/Birchpad/releases/download/v0.9.7/birchpad-0.9.7-windows-x64.zip"><span>Portable ZIP x64</span><span data-size>30 MB</span></a></li>
-            <li><a data-asset="windows-arm64.zip" href="https://github.com/SecurityTrip/Birchpad/releases/download/v0.9.7/birchpad-0.9.7-windows-arm64.zip"><span>Portable ZIP ARM64</span><span data-size>28 MB</span></a></li>
+            <li><a data-asset="windows-x64-setup.exe" href="https://github.com/SecurityTrip/Birchpad/releases/download/v1.0.0/birchpad-1.0.0-windows-x64-setup.exe"><span>Installer x64</span><span data-size>42 MB</span></a></li>
+            <li><a data-asset="windows-arm64-setup.exe" href="https://github.com/SecurityTrip/Birchpad/releases/download/v1.0.0/birchpad-1.0.0-windows-arm64-setup.exe"><span>Installer ARM64</span><span data-size>38 MB</span></a></li>
+            <li><a data-asset="windows-x64.msi" href="https://github.com/SecurityTrip/Birchpad/releases/download/v1.0.0/birchpad-1.0.0-windows-x64.msi"><span>MSI for administrators</span><span data-size>25 MB</span></a></li>
+            <li><a data-asset="windows-x64.zip" href="https://github.com/SecurityTrip/Birchpad/releases/download/v1.0.0/birchpad-1.0.0-windows-x64.zip"><span>Portable ZIP x64</span><span data-size>30 MB</span></a></li>
+            <li><a data-asset="windows-arm64.zip" href="https://github.com/SecurityTrip/Birchpad/releases/download/v1.0.0/birchpad-1.0.0-windows-arm64.zip"><span>Portable ZIP ARM64</span><span data-size>28 MB</span></a></li>
           </ul>
           <p class="note">The installer needs no administrator rights and updates itself. SmartScreen asks on the first start: “More info” → “Run anyway”.</p>
         </div>
         <div class="os" data-os="macos">
           <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>macOS</h3>
           <ul>
-            <li><a data-asset="macos.dmg" href="https://github.com/SecurityTrip/Birchpad/releases/download/v0.9.7/birchpad-0.9.7-macos.dmg"><span>Birchpad.app</span><span data-size>67 MB</span></a></li>
-            <li><a data-asset="macos.pkg" href="https://github.com/SecurityTrip/Birchpad/releases/download/v0.9.7/birchpad-0.9.7-macos.pkg"><span>Self-updating PKG installer</span><span data-size>63 MB</span></a></li>
+            <li><a data-asset="macos.dmg" href="https://github.com/SecurityTrip/Birchpad/releases/download/v1.0.0/birchpad-1.0.0-macos.dmg"><span>Birchpad.app</span><span data-size>67 MB</span></a></li>
+            <li><a data-asset="macos.pkg" href="https://github.com/SecurityTrip/Birchpad/releases/download/v1.0.0/birchpad-1.0.0-macos.pkg"><span>Self-updating PKG installer</span><span data-size>63 MB</span></a></li>
           </ul>
           <p class="note">macOS 10.15.7 or later, Apple silicon and Intel. Open the DMG or unzip an older release and drag Birchpad to Applications. Install the PKG for automatic updates. If macOS blocks the first launch, use <a href="https://support.apple.com/en-us/102445">Open Anyway</a>.</p>
         </div>
         <div class="os" data-os="linux">
           <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>Linux</h3>
           <ul>
-            <li><a data-asset="linux-x64.zip" href="https://github.com/SecurityTrip/Birchpad/releases/download/v0.9.7/birchpad-0.9.7-linux-x64.zip"><span>Portable ZIP x64</span><span data-size>38 MB</span></a></li>
+            <li><a data-asset="linux-x64.zip" href="https://github.com/SecurityTrip/Birchpad/releases/download/v1.0.0/birchpad-1.0.0-linux-x64.zip"><span>Portable ZIP x64</span><span data-size>38 MB</span></a></li>
           </ul>
           <p class="note">To see Birchpad in the applications menu, copy the <code>.desktop</code> and <code>.png</code> files from the archive — <a href="/en/docs/install/#linux">instructions</a>.</p>
         </div>
       </div>
       <div class="dl-foot">
+        <span>Explore <a href="/en/hub/">Birch Hub</a>, the optional app launcher. Birchpad works on its own.</span>
         <span>Verify a download: <code>gh attestation verify &lt;file&gt; --repo SecurityTrip/Birchpad</code>, or with the release's SHA-256 checksums.</span>
       </div>
     </div>
@@ -482,7 +482,7 @@ Server <span class="f">--&gt;</span> Browser: <span class="s">200 OK</span>
       <li class="done"><span class="pin">✓</span><div><h3>Customization <span class="tag">0.1.4</span></h3><p>Themes and Notepad++ theme import, Preferences, Shortcut Mapper, macros, UDL, auto-completion, printing, the Russian interface.</p></div></li>
       <li class="done"><span class="pin">✓</span><div><h3>Plugins <span class="tag">0.1.5</span></h3><p>WebAssembly plugins, Rhai scripts, Plugins Admin; JSON, XML, Hex, Compare, Spell Checker.</p></div></li>
       <li class="done"><span class="pin">✓</span><div><h3>Full parity with Notepad++ <span class="tag">0.2.0 → 0.6.0</span></h3><p>Tabs and the Window menu, the toolbar, Markdown and PlantUML preview, print preview, the UDL editor, a German interface, plugin API 0.2, ComparePlus-style Compare.</p></div></li>
-      <li class="now"><span class="pin">7</span><div><h3>Beyond Notepad++ <span class="tag next">0.7.0 → 1.0</span></h3><p>Done: a command palette, Go to File, syntax-aware selection, sticky scroll and a new PlantUML preview. Version 0.8 added an LSP client, Git integration, an integrated terminal and file operations in the workspace tree. The roadmap includes multi-gigabyte files, CSV and JSON viewers, editing over SSH/SFTP and Vim mode.</p></div></li>
+      <li class="done"><span class="pin">✓</span><div><h3>Beyond Notepad++ <span class="tag">0.7.0 → 1.0.0</span></h3><p>The command palette, LSP, Git and an integrated terminal. Later releases added Workbench, large log search, CSV and JSON viewers, SFTP editing, Vim mode and a shortcut to Birch Hub.</p></div></li>
     </ol>
   </div>
 </section>
@@ -518,8 +518,8 @@ Server <span class="f">--&gt;</span> Browser: <span class="s">200 OK</span>
         <p>No. Birchpad is written from scratch in Rust and is not affiliated with Notepad++. It follows its features and habits so that switching is painless, but the code is its own and it runs on three systems.</p>
       </details>
       <details>
-        <summary>How ready is it?</summary>
-        <p>It is a beta: everything people usually open Notepad++ for is there, from Find in Files to themes, macros and plugins. Birchpad does what matters in Notepad++, and since 0.7.0 adds what Notepad++ does not have: a command palette, Go to File, syntax-aware selection. Version 0.8.0 added an LSP client, Git integration and an integrated terminal. Report bugs and ideas in <a href="https://github.com/SecurityTrip/Birchpad/issues">GitHub Issues</a>.</p>
+        <summary>Which version of Birchpad is stable?</summary>
+        <p>Birchpad 1.0.0 is a stable release for Windows, macOS and Linux. The editor runs and updates independently. Birch Hub is optional. Report bugs and suggest improvements in <a href="https://github.com/SecurityTrip/Birchpad/issues">GitHub Issues</a>.</p>
       </details>
       <details>
         <summary>Do Notepad++ plugins work?</summary>
@@ -548,6 +548,7 @@ Server <span class="f">--&gt;</span> Browser: <span class="s">200 OK</span>
     <p>Birchpad is an independent open-source project, licensed under MIT or Apache-2.0 at your option. It is not affiliated with Notepad++.</p>
     <nav aria-label="Links">
       <a href="https://github.com/SecurityTrip/Birchpad">GitHub</a>
+      <a href="/en/hub/">Birch Hub</a>
       <a href="/en/docs/">Docs</a>
       <a href="/en/changelog/">Changelog</a>
       <a href="/en/roadmap/">Roadmap</a>

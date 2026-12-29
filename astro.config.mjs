@@ -23,6 +23,10 @@ function lastmod(url) {
   const path = new URL(url).pathname.replace(/^\/|\/$/g, "");
   if (path === "" || path === "en") return gitDate(`public/${path ? "en/" : ""}index.html`);
   const slug = path.replace(/^en\//, "");
+  if (slug === "hub") {
+    return latest(gitDate(`public/${path}/index.html`), gitDate("public/assets/hub.js"),
+      gitDate("public/assets/hub.css"), gitDate("public/assets/hub"));
+  }
   if (slug in generated) return latest(generated[slug], gitDate("scripts/sync.mjs"));
   for (const file of [`src/content/docs/${path}.md`, `src/content/docs/${path}.mdx`, `src/content/docs/${path}/index.md`]) {
     if (existsSync(file)) return gitDate(file);
@@ -107,7 +111,7 @@ export default defineConfig({
       ],
     }),
     sitemap({
-      customPages: ["https://birchpad.ru/", "https://birchpad.ru/en/"],
+      customPages: ["", "en/", "hub/", "en/hub/"].map((path) => `https://birchpad.ru/${path}`),
       i18n: { defaultLocale: "ru", locales: { ru: "ru", en: "en" } },
       serialize(item) {
         const date = lastmod(item.url);

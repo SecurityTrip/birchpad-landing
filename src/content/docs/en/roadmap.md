@@ -35,7 +35,7 @@ Everything Phases 1–5 did differently or left for later. The phase ships in se
 - **✓ 0.5.0**: print preview, file hashes in a window, Notepad++'s Help menu, all of Notepad++'s command line options, installing PlantUML with one button.
 - **✓ 0.6.0**: plugin API 0.2 (settings, files with permission, panels of their own, background work), script commands, ComparePlus-style Compare, JSON Viewer's tree, XPath and schema validation in XML Tools, Hex Editor in place, an English dictionary included, the online plugin catalog, documentation in Russian, a last comparison with Notepad++.
 
-## 7. Beyond Notepad++ — 0.7.0 → 1.0.0
+## ✓ 7. Beyond Notepad++ — 0.7.0 → 1.0.0
 
 - **✓ 0.7.0**: a command palette, Go to File, syntax-aware selection, sticky scroll, and the few menus, Preferences and command line options of Notepad++ 8 that the last comparison found missing.
 - **✓ 0.7.1–0.7.6**: minimizing to the system tray, a custom dark tone; zoom, a white background and export for PlantUML diagrams; fixes and security updates.
@@ -44,15 +44,15 @@ Everything Phases 1–5 did differently or left for later. The phase ships in se
 - **✓ 0.8.1**: a floating Find window, file operations in the workspace tree and a French interface.
 - **✓ 0.8.2**: a Spanish interface, macOS DMG and PKG packages and preparation of WinGet submissions for the MSI.
 - **✓ 0.8.3**: fixes to XML validation and automatic updates on macOS.
-- **0.9.0**: read-only viewing and search for multi-gigabyte UTF-8 files, CSV and JSON viewers, editing existing files over SFTP through OpenSSH, and opt-in Vim mode.
-- **0.9.1**: separate font and size preferences for Markdown and PlantUML preview.
-- **0.9.2**: restores window size, maximized state, dock widths and expanded folders, and adds an inline Document Map with hover previews and markers for search, bookmarks and diagnostics.
-- **0.9.3**: a project notification center with unread history and a signed feed, independent of updates.
-- **0.9.4**: two- or three-pane file comparison, JSON/YAML conversion, CSV column shading and a viewer for multi-gigabyte CSV exports.
-- **0.9.5**: Workbench, a customizable tool rail, Git status and local commits in the workspace, and one Compare menu.
-- **0.9.6**: streaming search results and history controls, on-demand large log tabs, improved spell checking and terminal typography, and save/recovery safeguards.
-- **0.9.7**: Korean interface and notification translations, Finder and Windows tray file opening fixes, PlantUML preview and Linux D-Bus security fixes.
-- **1.0.0**: closing the phase.
+- **✓ 0.9.0**: read-only viewing and search for multi-gigabyte UTF-8 files, CSV and JSON viewers, editing existing files over SFTP through OpenSSH, and opt-in Vim mode.
+- **✓ 0.9.1**: separate font and size preferences for Markdown and PlantUML preview.
+- **✓ 0.9.2**: restores window size, maximized state, dock widths and expanded folders, and adds an inline Document Map with hover previews and markers for search, bookmarks and diagnostics.
+- **✓ 0.9.3**: a project notification center with unread history and a signed feed, independent of updates.
+- **✓ 0.9.4**: two- or three-pane file comparison, JSON/YAML conversion, CSV column shading and a viewer for multi-gigabyte CSV exports.
+- **✓ 0.9.5**: Workbench, a customizable tool rail, Git status and local commits in the workspace, and one Compare menu.
+- **✓ 0.9.6**: streaming search results and history controls, on-demand large log tabs, improved spell checking and terminal typography, and save/recovery safeguards.
+- **✓ 0.9.7**: Korean interface and notification translations, Finder and Windows tray file opening fixes, PlantUML preview and Linux D-Bus security fixes.
+- **✓ 1.0.0** — stable release. Open [Birch Hub](/en/hub/) from Help, optionally install it on Windows x64 and manage installation statistics separately in each app.
 
 ## Releases
 

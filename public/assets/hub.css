@@ -1,0 +1,82 @@
+/* Birch Hub uses the typography and color tokens of the editor landing page. */
+.hub .top { border-color: var(--line); }
+.hub .hero { padding-block: clamp(42px, 7vw, 90px) clamp(44px, 6vw, 76px); }
+.hub .hero .wrap { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: 52px; }
+.hub h1 { display: flex; gap: .32em; align-items: center; font-size: clamp(43px, 6vw, 68px); }
+.hub h1 svg { width: .92em; height: .92em; flex-shrink: 0; }
+.hub .lead { max-width: 29em; margin-bottom: 24px; }
+.hub .cta-note, .hub footer { color: var(--ink-2); }
+.hub .cta-note { font-size: 15px; max-width: 32em; }
+.hub .cta-note a { color: var(--green); white-space: nowrap; }
+.hub .btn { justify-content: center; }
+.hub .btn-ghost { background: transparent; }
+.hub [hidden] { display: none; }
+.hub-preview { margin: 0; text-align: center; }
+.hub-preview picture {
+  display: block;
+  padding: clamp(16px, 3.2vw, 42px);
+  border-radius: 24px;
+  border: 1px solid color-mix(in srgb, var(--green) 16%, var(--line));
+  background:
+    radial-gradient(ellipse at 95% -15%, var(--green-soft), transparent 70%),
+    radial-gradient(ellipse at -25% 65%, var(--paper-2), transparent 80%),
+    color-mix(in srgb, var(--green) 16%, var(--paper));
+}
+.hub-preview img {
+  margin: auto; width: 100%; max-width: 408px; height: auto; border-radius: 10px;
+  box-shadow: 0 2px 5px rgb(13 26 18 / .12), 0 22px 40px -17px rgb(13 26 18 / .36);
+}
+.hub-preview figcaption { margin-top: 14px; color: var(--ink-2); font: 13px/1.5 var(--mono); }
+
+.hub-download { padding: clamp(38px, 6vw, 68px) 0; background: var(--paper-2); border-block: 1px solid var(--line); }
+.hub-download .sub { margin-bottom: 22px; }
+.hub-platforms { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 0 26px; }
+.hub-platform {
+  display: grid; grid-template-columns: minmax(158px, .38fr) minmax(0, 1fr) auto;
+  align-items: center; gap: 20px; padding-block: 23px;
+}
+.hub-platform + .hub-platform { border-top: 1px solid var(--line); }
+.hub-platform h3 { font-size: 20px; display: flex; gap: 10px; align-items: center; }
+.hub-platform h3 svg { width: 24px; height: 24px; color: var(--green); }
+.hub-platform h3 + span { display: block; margin: 7px 0 0 34px; color: var(--ink-2); font: 13px/1.4 var(--mono); }
+.hub-platform p { overflow-wrap: anywhere; margin: 0; font-size: 16px; line-height: 1.55; color: var(--ink-2); text-wrap: pretty; }
+.hub-files { display: grid; gap: 8px; min-width: 240px; }
+.hub-files > span { color: var(--ink-2); font-size: 14px; }
+.hub-files .btn { box-shadow: none; font-size: 14px; padding: 10px 13px; justify-content: space-between; gap: 14px; border-radius: 9px; }
+.hub-files small { font-family: var(--mono); font-size: 12px; margin: 0; white-space: nowrap; opacity: 1; }
+.hub-signing { margin: 20px 0 0; max-width: 65em; font-size: 14px; color: var(--ink-2); }
+.hub-download-links { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 15px; }
+.hub-guide { padding-top: clamp(44px, 7vw, 76px); }
+.hub-guide .wrap { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr); gap: 46px; }
+.hub-guide .faq { min-width: 0; }
+.hub-guide .faq summary { min-height: 50px; }
+.hub-guide .faq p { font-size: 16px; }
+.hub-guide .faq summary::after { color: var(--green); }
+.hub footer { margin-top: clamp(56px, 7vw, 82px); }
+
+@media (max-width: 960px) {
+  .hub .hero .wrap { gap: 25px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .hub .btn { font-size: 15px; padding: 12px 16px; }
+  .hub-preview picture { padding: 16px; }
+  .hub-platform { grid-template-columns: 155px minmax(0, 1fr); gap: 12px 22px; }
+  .hub-files { grid-column: 2; min-width: 0; display: flex; flex-wrap: wrap; }
+  .hub-files .btn { padding: 10px 13px; font-size: 14px; }
+}
+@media (max-width: 760px) {
+  .hub .hero .wrap, .hub-guide .wrap { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .hub .hero .wrap { max-width: 570px; }
+  .hub-preview { width: 100%; max-width: 460px; }
+  .hub .nav .gh { display: none; }
+  .hub-platforms { padding-inline: 18px; }
+  .hub-platform { grid-template-columns: minmax(0, 1fr); }
+  .hub-platform h3 + span { margin: 0; }
+  .hub-platform > div:first-child { display: flex; gap: 10px 14px; flex-wrap: wrap; align-items: baseline; }
+  .hub-files { grid-column: auto; }
+  .hub-files .btn { min-height: 44px; flex-grow: 1; }
+  .hub-guide h2 { margin: 0; }
+}
+@media (max-width: 480px) {
+  .hub-preview picture { padding: 10px; border-radius: 16px; }
+  .hub-preview figcaption { font-size: 12px; }
+  .hub .top .wrap { gap: 10px; }
+}

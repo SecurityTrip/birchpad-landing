@@ -44,6 +44,22 @@ The service keeps one record per ID with the first and current versions, channel
 
 Links you choose to open go to your browser.
 
+## Birch Hub installation statistics
+
+[Birch Hub](/en/hub/) checks the catalog and its own updates independently of the editor. If the update server is unavailable, Hub may request the same signed documents from GitHub. These requests contain no installation ID.
+
+Installation statistics are on by default. While running, Hub sends its own random installation ID, Hub version and platform to `api.birchpad.ru` at most once per UTC day. Hub uses a separate ID from the editor. It never sends the list of installed apps, file names or document contents. For each ID, the service keeps the latest version and platform and the times of the first and most recent reports.
+
+Expand the Birch Hub card and turn off statistics to stop sending reports. This deletes the local ID. Past reports still count on the server. Turning statistics back on creates a new ID. The editor has its own setting.
+
+## From Birchpad to Hub
+
+With installation statistics enabled, the editor can report the offer, the decision, dismissal and installation steps. It sends a random per-offer ID, event name, source (automatic or Help), editor version and platform. Error reports omit the error text. These events contain no permanent installation IDs.
+
+When installation statistics are enabled, Birchpad can create a temporary receipt for Hub Setup on Windows x64 in `%LOCALAPPDATA%\Birch\HubOffer\v1.json`. For seven days Hub can use the same offer ID to report opening the panel and launching the editor if Hub statistics are on. Starting in the tray does not count as opening the panel.
+
+The service counts each action once per offer. After seven days it aggregates the results by day of offer, version, platform and source. It keeps a hash of the offer ID for one extra day to detect duplicates. Turn off installation statistics in both the editor and Hub to stop reporting. The two settings are independent.
+
 ## This website
 
 birchpad.ru is a static site on GitHub Pages with no analytics and no cookies. The download buttons ask GitHub's API for the latest version number.

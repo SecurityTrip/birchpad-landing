@@ -6,6 +6,11 @@ documentation, in Russian and English.
 - `public/` — the landing pages as plain HTML and CSS (`index.html`, `en/index.html`, `assets/`),
   copied to the site as they are. `assets/site.js` moves the download links to the latest release
   through the GitHub API and picks the download for the visitor's system.
+- `public/hub/` and `public/en/hub/` — the optional Birch Hub launcher. `assets/hub.js`
+  only shows packages present in a published stable release of SecurityTrip/birch-hub.
+  Update the static version, links and file sizes in both languages for each stable
+  release so downloads still work without JavaScript or the GitHub API. The screenshots show Hub in demo mode.
+  Test downloads for both products offline with `node --test scripts/*-downloads.test.mjs`.
 - `src/content/docs/` — the documentation, roadmap, privacy policy and contributing guide
   ([Astro](https://astro.build) + [Starlight](https://starlight.astro.build)); Russian at the
   root, English under `en/`. The sidebar is in `astro.config.mjs`.
